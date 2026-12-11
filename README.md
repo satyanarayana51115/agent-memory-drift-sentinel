@@ -109,7 +109,11 @@ streamlit run dashboard.py
 
 ## 👤 Author
 
-​Manepalli Satyanarayana
-AI Automation & SDET Engineer | Zero-LLM Deterministic QA Architectures
-​GitHub: @satyanarayana51115
-​Portfolio: satya-automation-portfolio
+**Manepalli Satyanarayana**
+
+AI Automation & SDET Engineer
+
+Zero-LLM Deterministic QA Architectures
+
+- **GitHub:** [@satyanarayana51115](https://github.com/satyanarayana51115)
+- **Portfolio:** [satya-automation-portfolio](https://satyanarayana51115.github.io/satya-automation-portfolio/)
